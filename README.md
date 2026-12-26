@@ -1,13 +1,21 @@
-# W17 Teardown
+<h1 align="center">W17 Teardown</h1>
 
-An interactive, annotated 3D teardown of the **Mercedes-AMG F1 W17 E PERFORMANCE**,
-the team's 2026 car. One page, no start screen: it loads straight into the model.
+<p align="center"><a href="https://zakedwardscode.github.io/f1ModelCar/"><img src="docs/images/banner.webp" alt="The W17 model" width="100%"></a></p>
 
-Zoom in and the annotation density increases. Pulled back you see major
-assemblies. Push in and subsystems appear, then individual components, then
-fasteners, sensors and valves. 179 parts are annotated, each with its own
-specification table, written explanation and a tag saying where the
-information came from.
+<p align="center"><b>Take a 2026 Formula 1 car apart in your browser.</b></p>
+
+<p align="center"><a href="https://zakedwardscode.github.io/f1ModelCar/">▶ Open the car</a> &nbsp;·&nbsp; 179 labelled parts</p>
+
+An interactive 3-D teardown of the Mercedes-AMG F1 W17. From a distance you see the big assemblies. Move in and the labels go deeper, down to fasteners, sensors and valves. Every part has its own specification, a written explanation and a tag saying where the information came from.
+
+| | |
+|---|---|
+| <img src="docs/images/explode.webp" alt="Pull it apart."> | <img src="docs/images/rear-wing.webp" alt="Read any part."> |
+| **Pull it apart.** One slider spreads the whole car out. | **Read any part.** What it does, and how it moves. |
+| <img src="docs/images/cockpit.webp" alt="Get in close."> | <img src="docs/images/front-wing.webp" alt="Follow a tour."> |
+| **Get in close.** Down to the buttons on the steering wheel. | **Follow a tour.** Jump straight to the wing, cockpit or power unit. |
+
+Built from code with three.js. An unofficial study project, not connected to Mercedes or Formula 1.
 
 ## Running it
 
