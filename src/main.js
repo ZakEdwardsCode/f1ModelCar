@@ -13,7 +13,19 @@ const canvas = document.getElementById('gl');
 const stored = (() => { try { return localStorage.getItem('w17-quality'); } catch { return null; } })();
 let quality = stored || detectQuality();
 const Q = qualitySettings(quality);
-const { renderer, scene, camera, controls } = createScene(canvas, quality);
+const { renderer, scene, camera, controls } = (() => {
+  try {
+    return createScene(canvas, quality);
+  } catch (err) {
+    // No WebGL: say so instead of leaving the loader running forever.
+    const loader = document.getElementById('loader');
+    loader.classList.add('failed');
+    loader.setAttribute('role', 'alert');
+    loader.querySelector('.loader-text').textContent =
+      '3D graphics are off in this browser. Turn on hardware acceleration in its settings, or try another browser, then reload.';
+    throw err;
+  }
+})();
 if (quality === 'low') document.body.classList.add('perf-low');
 const flight = new CameraFlight(camera, controls);
 
